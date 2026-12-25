@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Health
 
 > **Your Health, Your Journey.**
@@ -93,3 +94,6 @@ All UI text lives in `src/data/translations.js`. Components call `t('section.key
 6. Switch to Persian: layout flips to RTL and text is translated; reload to confirm it persists.
 7. Log out, register a second account: it should not see the first account's data.
 8. Resize to mobile width: navbar menu, pill tabs and forms should not overflow horizontally.
+=======
+# SmartHealth
+>>>>>>> b158cc639cdb6fecfe191e320e80200701a246e1
